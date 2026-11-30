@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SORI ERP. Sistema de Operaciones y Recursos Integrales para la gestión empresarial.">
+<meta name="theme-color" content="#101b2b">
+<title>SORI ERP — Gestión empresarial integrada</title>
+<style>
+:root {
+    color-scheme: dark;
+    --bg: #101b2b;
+    --surface: #1b2a3d;
+    --accent: #25b99a;
+    --text: #f1f5f9;
+    --muted: #a7b8ca;
+    --border: #304056;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.7 system-ui, sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 5px;
+}
+.container {
+    width: min(1160px, 90%);
+    margin-inline: auto;
+}
+header {
+    border-bottom: 1px solid var(--border);
+}
+nav {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+.logo {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+.logo span { color: var(--accent); }
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    color: var(--muted);
+    font-size: 14px;
+}
+.links a:hover { color: var(--accent); }
+.hero {
+    padding: 110px 0;
+    background: radial-gradient(
+        ellipse at 80% 0%,
+        #173e43 0%, transparent 55%
+    );
+}
+.eyebrow {
+    color: var(--accent);
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+h1 {
+    font-size: clamp(44px, 7vw, 82px);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    margin: 24px 0;
+}
+h1 span { color: var(--accent); }
+h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin: 12px 0 20px;
+}
+h3 { margin: 12px 0 8px; }
+p { color: var(--muted); }
+.hero p {
+    max-width: 650px;
+    font-size: 19px;
+}
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 32px;
+}
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-weight: 650;
+    transition: background .2s;
+}
+.primary {
+    background: var(--accent);
+    color: var(--bg);
+    border-color: var(--accent);
+}
+.primary:hover { background: #50d4b7; }
+.secondary:hover { background: var(--surface); }
+section { padding: 80px 0; }
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 36px;
+}
+.card {
+    background: var(--surface);
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+.card p { margin-bottom: 0; }
+.number {
+    color: var(--accent);
+    font: 600 14px monospace;
+}
+.alternate {
+    background: #142133;
+    border-block: 1px solid var(--border);
+}
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+.screenshot {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+}
+.features {
+    padding-left: 20px;
+    color: var(--muted);
+}
+.features li { margin: 10px 0; }
+.features li::marker { color: var(--accent); }
+.stack {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 36px;
+}
+.stack div {
+    padding: 24px 12px;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    font-weight: 700;
+}
+.stack small {
+    display: block;
+    font-weight: 400;
+    color: var(--muted);
+}
+.cta { text-align: center; }
+.cta .buttons { justify-content: center; }
+footer {
+    padding: 36px 0;
+    border-top: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--muted);
+}
+footer .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+@media (max-width: 760px) {
+    nav { padding: 16px 0; }
+    .links { gap: 16px; }
+    .hero { padding: 70px 0; }
+    section { padding: 50px 0; }
+    .grid, .stack {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .split { grid-template-columns: 1fr; }
+}
+@media (max-width: 440px) {
+    .grid { grid-template-columns: 1fr; }
+    .card { padding: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <nav class="container" aria-label="Navegación principal">
+        <a href="#" class="logo" aria-label="SORI, inicio">sori<span>.</span></a>
+        <div class="links">
+            <a href="#modulos">Módulos</a>
+            <a href="#plataforma">Plataforma</a>
+            <a href="#tecnologia">Tecnología</a>
+            <a href="https://github.com/sorierp/sorierp">GitHub ↗</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <div class="eyebrow">
+                Sistema de Operaciones y Recursos Integrales
+            </div>
+            <h1>Toda tu empresa.<br>
+                <span>Un solo sistema.</span>
+            </h1>
+            <p>
+                Gestiona las operaciones, los recursos y la
+                información de tu empresa desde una plataforma
+                web integrada, instalada en tu propia infraestructura.
+            </p>
+            <div class="buttons">
+                <a class="btn primary" href="#modulos">
+                    Explorar SORI →
+                </a>
+                <a class="btn secondary"
+                   href="https://github.com/sorierp/sorierp">
+                    Código fuente
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="modulos" class="container">
+        <div class="eyebrow">Gestión integral</div>
+        <h2>Una plataforma para tu empresa.</h2>
+        <p>Las principales áreas de gestión reunidas en un mismo entorno.</p>
+
+        <div class="grid">
+            <article class="card">
+                <div class="number">01 / COMERCIAL</div>
+                <h3>Facturación y ventas</h3>
+                <p>Cotizaciones, facturas, compras y devoluciones.</p>
+            </article>
+            <article class="card">
+                <div class="number">02 / OPERACIONES</div>
+                <h3>Inventarios</h3>
+                <p>Productos, existencias y movimientos de mercancía.</p>
+            </article>
+            <article class="card">
+                <div class="number">03 / FINANZAS</div>
+                <h3>Contabilidad</h3>
+                <p>Documentos contables e integración con las operaciones.</p>
+            </article>
+            <article class="card">
+                <div class="number">04 / RECURSOS</div>
+                <h3>Tesorería</h3>
+                <p>Pagos, recaudos y gestión de cartera.</p>
+            </article>
+            <article class="card">
+                <div class="number">05 / PERSONAL</div>
+                <h3>Nómina</h3>
+                <p>Información de empleados y gestión de nómina.</p>
+            </article>
+            <article class="card">
+                <div class="number">06 / ORGANIZACIÓN</div>
+                <h3>Multiempresa</h3>
+                <p>Accesos y bases de datos independientes para cada cliente.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="plataforma" class="alternate">
+        <div class="container split">
+            <div>
+                <div class="eyebrow">Independencia tecnológica</div>
+                <h2>Tu infraestructura.<br>Tus datos.</h2>
+                <p>
+                    SORI permite administrar varios clientes desde
+                    una instalación, manteniendo separados sus datos.
+                </p>
+                <ul class="features">
+                    <li>Instalación en servidores propios.</li>
+                    <li>Bases de datos independientes por cliente.</li>
+                    <li>Migración desde bases Microsoft Access compatibles.</li>
+                    <li>Copias de seguridad automatizadas.</li>
+                    <li>Interfaz en español e inglés.</li>
+                    <li>Control de acceso mediante roles.</li>
+                </ul>
+            </div>
+            <img class="screenshot"
+                 src="sori.png"
+                 alt="Pantalla de acceso de SORI ERP"
+                 loading="lazy">
+        </div>
+    </section>
+
+    <section id="tecnologia" class="container">
+        <div class="eyebrow">Arquitectura</div>
+        <h2>Tecnologías consolidadas.</h2>
+        <p>
+            Una arquitectura basada en herramientas ampliamente
+            utilizadas en servidores Linux.
+        </p>
+        <div class="stack">
+            <div>PHP<small>Aplicación web</small></div>
+            <div>MariaDB<small>Base de datos</small></div>
+            <div>Apache<small>Servidor web</small></div>
+            <div>Ubuntu<small>Sistema operativo</small></div>
+        </div>
+    </section>
+
+    <section class="alternate cta">
+        <div class="container">
+            <div class="eyebrow">Proyecto SORI</div>
+            <h2>Conoce el proyecto.</h2>
+            <p>
+                Consulta el código, los requisitos técnicos
+                y las instrucciones de instalación.
+            </p>
+            <div class="buttons">
+                <a class="btn primary"
+                   href="https://github.com/sorierp/sorierp">
+                    Ver en GitHub ↗
+                </a>
+                <a class="btn secondary"
+                   href="https://github.com/sorierp/sorierp#readme">
+                    Documentación
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <div>
+            <a class="logo" href="#">sori<span>.</span></a>
+            <div>Sistema de Operaciones y Recursos Integrales</div>
+        </div>
+        <a href="https://github.com/sorierp/sorierp">
+            GitHub ↗
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>
+
