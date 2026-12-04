@@ -1,10 +1,10 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es-CO">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="SORI ERP — Integrated Operations and Resources System">
+<meta name="description" content="SORI ERP — Sistema de Operaciones y Recursos Integrales">
 <meta name="theme-color" content="#e3e8ee">
 <title>SORI ERP</title>
 <style>
@@ -59,6 +59,10 @@ nav {
     font-weight: 800;
     letter-spacing: -1px;
     color: var(--text);
+}
+.brand img {
+    display: block;
+    height: 64px;
 }
 .links {
     display: flex;
@@ -145,6 +149,10 @@ p {
     border-radius: 18px;
     padding: 12px;
     box-shadow: 0 12px 32px #1d365820;
+}
+.previews {
+    display: grid;
+    gap: 18px;
 }
 .preview img {
     display: block;
@@ -270,10 +278,10 @@ footer a:hover {
 
 <header>
     <nav class="container">
-        <a class="brand" href="#">SORI ERP</a>
+        <a class="brand" href="#"><img src="https://raw.githubusercontent.com/sorierp/sorierp/refs/heads/master/img/sorilogo.png" alt="SORI ERP"></a>
         <div class="links">
-            <a href="#modules" data-es="Módulos">Modules</a>
-            <a href="#installation" data-es="Instalación">Installation</a>
+            <a href="#modulos">Módulos</a>
+            <a href="#instalacion">Instalación</a>
             <a href="https://github.com/sorierp/sorierp">GitHub ↗</a>
         </div>
     </nav>
@@ -283,119 +291,78 @@ footer a:hover {
     <section class="hero">
         <div class="container hero-grid">
             <div>
-                <div class="eyebrow"
-                     data-es="Software de gestión empresarial">
-                    Enterprise resource planning
-                </div>
+                <div class="eyebrow">Software de gestión empresarial</div>
                 <h1>SORI ERP</h1>
-                <p class="subtitle"
-                   data-es="Sistema de Operaciones y Recursos Integrales">
-                    Integrated Operations and Resources System
-                </p>
-                <p data-es="Gestión empresarial desde una plataforma web instalada en tu propia infraestructura.">
-                    Business management through a web platform
-                    hosted on your own infrastructure.
-                </p>
+                <p class="subtitle">Sistema de Operaciones y Recursos Integrales</p>
+                <p>Gestión empresarial desde una plataforma web instalada en tu propia infraestructura.</p>
                 <div class="buttons">
                     <a class="button primary"
-                       href="https://github.com/sorierp/sorierp"
-                       data-es="Ver en GitHub ↗">
-                        View on GitHub ↗
-                    </a>
+                       href="https://github.com/sorierp/sorierp">Ver en GitHub ↗</a>
                     <a class="button"
-                       href="#installation"
-                       data-es="Instalación">
-                        Installation
-                    </a>
+                       href="#instalacion">Instalación</a>
                 </div>
             </div>
-            <div class="preview">
-                <img src="https://raw.githubusercontent.com/sorierp/sorierp/refs/heads/master/img/sori.png"
-                     alt="SORI ERP sign-in screen"
-                     data-es-alt="Pantalla de acceso de SORI ERP">
+            <div class="previews">
+                <div class="preview">
+                    <img src="https://raw.githubusercontent.com/sorierp/sorierp/refs/heads/master/img/sori_home.png" alt="Pantalla inicial de SORI ERP con las áreas del negocio">
+                </div>
+                <div class="preview">
+                    <img src="https://raw.githubusercontent.com/sorierp/sorierp/refs/heads/master/img/sori_login.png" alt="Pantalla de usuario y contraseña de SORI ERP">
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="modules" class="container">
-        <div class="eyebrow"
-             data-es="Funcionalidades">Features</div>
-        <h2 data-es="Gestión empresarial integrada">
-            Integrated business management
-        </h2>
+    <section id="modulos" class="container">
+        <div class="eyebrow">Funcionalidades</div>
+        <h2>Gestión empresarial integrada</h2>
 
         <div class="grid">
             <article class="module">
                 <div class="number">01</div>
-                <h3 data-es="Ventas y compras">
-                    Sales and purchases
-                </h3>
-                <p data-es="Cotizaciones, facturas, compras y devoluciones.">
-                    Quotes, invoices, purchases and returns.
-                </p>
+                <h3>Ventas y compras</h3>
+                <p>Cotizaciones, facturas, compras y devoluciones.</p>
             </article>
 
             <article class="module">
                 <div class="number">02</div>
-                <h3 data-es="Inventarios">Inventory</h3>
-                <p data-es="Productos, almacenes y movimientos de mercancía.">
-                    Products, warehouses and stock movements.
-                </p>
+                <h3>Inventarios</h3>
+                <p>Productos, almacenes y movimientos de mercancía.</p>
             </article>
 
             <article class="module">
                 <div class="number">03</div>
-                <h3 data-es="Contabilidad">Accounting</h3>
-                <p data-es="Consulta de registros e integración contable de operaciones.">
-                    Accounting records and integration with
-                    business transactions.
-                </p>
+                <h3>Contabilidad</h3>
+                <p>Consulta de registros e integración contable de operaciones.</p>
             </article>
 
             <article class="module">
                 <div class="number">04</div>
-                <h3 data-es="Tesorería">Treasury</h3>
-                <p data-es="Consulta de cartera y registro de abonos recibidos.">
-                    Receivables and customer payments.
-                </p>
+                <h3>Tesorería</h3>
+                <p>Consulta de cartera y registro de abonos recibidos.</p>
             </article>
 
             <article class="module">
                 <div class="number">05</div>
-                <h3 data-es="Personal">Staff</h3>
-                <p data-es="Consulta de información de empleados y registros de nómina.">
-                    Employee information and payroll records.
-                </p>
+                <h3>Personal</h3>
+                <p>Consulta de información de empleados y registros de nómina.</p>
             </article>
 
             <article class="module">
                 <div class="number">06</div>
-                <h3 data-es="Multiempresa">Multi-tenant</h3>
-                <p data-es="Una instalación, múltiples clientes y bases de datos independientes.">
-                    One installation, multiple clients and
-                    independent databases.
-                </p>
+                <h3>Multiempresa</h3>
+                <p>Una instalación, múltiples clientes y bases de datos independientes.</p>
             </article>
         </div>
 
-        <p data-es="SORI está en desarrollo activo. Consulta la documentación para conocer el alcance actual de cada módulo.">
-            SORI is under active development. See the documentation
-            for the current scope of each module.
-        </p>
+        <p>SORI está en desarrollo activo. Consulta la documentación para conocer el alcance actual de cada módulo.</p>
     </section>
 
     <section class="alternate">
         <div class="container">
-            <div class="eyebrow"
-                 data-es="Arquitectura">Architecture</div>
-            <h2 data-es="Tu infraestructura. Tus datos.">
-                Your infrastructure. Your data.
-            </h2>
-            <p data-es="Cada cliente dispone de su propio acceso y base de datos. SORI también permite migrar información desde bases de datos Microsoft Access anteriores.">
-                Each client has its own login and database.
-                SORI also supports migration from legacy
-                Microsoft Access databases.
-            </p>
+            <div class="eyebrow">Arquitectura</div>
+            <h2>Tu infraestructura. Tus datos.</h2>
+            <p>Cada cliente dispone de su propio acceso y base de datos. SORI también permite migrar información desde bases de datos Microsoft Access anteriores.</p>
             <div class="stack">
                 <span>Ubuntu</span>
                 <span>Apache</span>
@@ -405,55 +372,29 @@ footer a:hover {
         </div>
     </section>
 
-    <section id="installation" class="container">
-        <div class="eyebrow"
-             data-es="Primeros pasos">Getting started</div>
-        <h2 data-es="Instala SORI">Install SORI</h2>
-        <p data-es="Consulta los requisitos y las instrucciones antes de ejecutar el instalador.">
-            Review the requirements and instructions before
-            running the installer.
-        </p>
+    <section id="instalacion" class="container">
+        <div class="eyebrow">Primeros pasos</div>
+        <h2>Instala SORI</h2>
+        <p>Consulta los requisitos y las instrucciones antes de ejecutar el instalador.</p>
         <pre><code>git clone https://github.com/sorierp/sorierp.git
 cd sorierp
-sudo bash sorisetup.sh --install</code></pre>
+sudo bash sorinstalar.sh --instalar</code></pre>
 
         <div class="buttons">
             <a class="button primary"
-               href="https://github.com/sorierp/sorierp#readme"
-               data-es="Documentación">
-                Documentation
-            </a>
+               href="https://github.com/sorierp/sorierp#readme">Documentación</a>
             <a class="button"
-               href="https://github.com/sorierp/sorierp/issues"
-               data-es="Reportar problemas">
-                Report issues
-            </a>
+               href="https://github.com/sorierp/sorierp/issues">Reportar problemas</a>
         </div>
     </section>
 </main>
 
 <footer>
     <div class="container">
-        SORI ERP by <a href="https://www.maravento.com">maravento.com</a>
+        Sori ERP by <a href="https://www.maravento.com">maravento.com</a>
     </div>
 </footer>
 
-<script>
-if (/^es(?:-|$)/i.test(navigator.language)) {
-    document.documentElement.lang = 'es';
-
-    document.querySelectorAll('[data-es]').forEach(element => {
-        element.textContent = element.dataset.es;
-    });
-
-    document.querySelectorAll('[data-es-alt]').forEach(element => {
-        element.alt = element.dataset.esAlt;
-    });
-
-    document.querySelector('meta[name="description"]').content =
-        'SORI ERP — Sistema de Operaciones y Recursos Integrales';
-}
-</script>
 
 </body>
 </html>
