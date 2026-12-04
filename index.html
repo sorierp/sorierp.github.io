@@ -1,5 +1,5 @@
-
 <!DOCTYPE html>
+<!-- FILE: index.html -->
 <html lang="es-CO">
 <head>
 <meta charset="UTF-8">
@@ -62,7 +62,7 @@ nav {
 }
 .brand img {
     display: block;
-    height: 64px;
+    height: 48px;
 }
 .links {
     display: flex;
@@ -99,6 +99,9 @@ h1 {
     letter-spacing: -5px;
     margin: 20px 0;
     color: var(--text);
+}
+h1 span {
+    color: #a67c00;
 }
 h2 {
     font-size: clamp(28px, 4vw, 40px);
@@ -278,7 +281,7 @@ footer a:hover {
 
 <header>
     <nav class="container">
-        <a class="brand" href="#"><img src="https://raw.githubusercontent.com/sorierp/sorierp/refs/heads/master/img/sorilogo.png" alt="SORI ERP"></a>
+        <a class="brand" href="#"><img src="https://raw.githubusercontent.com/sorierp/sorierp/refs/heads/master/img/sorilogo.png" alt="Sori ERP"></a>
         <div class="links">
             <a href="#modulos">Módulos</a>
             <a href="#instalacion">Instalación</a>
@@ -292,7 +295,7 @@ footer a:hover {
         <div class="container hero-grid">
             <div>
                 <div class="eyebrow">Software de gestión empresarial</div>
-                <h1>SORI ERP</h1>
+                <h1>Sori <span>ERP</span></h1>
                 <p class="subtitle">Sistema de Operaciones y Recursos Integrales</p>
                 <p>Gestión empresarial desde una plataforma web instalada en tu propia infraestructura.</p>
                 <div class="buttons">
@@ -375,7 +378,7 @@ footer a:hover {
         <p>Consulta los requisitos y las instrucciones antes de ejecutar el instalador.</p>
         <pre><code>git clone https://github.com/sorierp/sorierp.git
 cd sorierp
-sudo bash sorinstalar.sh --instalar</code></pre>
+sudo bash sori.sh --install</code></pre>
 
         <div class="buttons">
             <a class="button primary"
